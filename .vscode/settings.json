@@ -1,0 +1,33 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Energy Analyzer DB",
+            "username": "postgres",
+            "database": "energy_consumer",
+            "password": "Bhavanarushi"
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "sshOptions": {
+                "port": 22
+            },
+            "driver": "MySQL",
+            "name": "Prem",
+            "username": "system",
+            "connectionTimeout": 30,
+            "database": "oracle",
+            "password": ""
+        }
+    ]
+}
